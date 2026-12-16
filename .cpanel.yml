@@ -1,0 +1,13 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/southinno/ict-app
+    - /bin/mkdir -p $DEPLOYPATH/public $DEPLOYPATH/routes $DEPLOYPATH/models
+    - /bin/cp src/Backend/package.json $DEPLOYPATH/
+    - /bin/cp src/Backend/package-lock.json $DEPLOYPATH/
+    - /bin/cp src/Backend/server.js $DEPLOYPATH/
+    - /bin/cp -R src/Backend/routes/. $DEPLOYPATH/routes/
+    - /bin/cp -R src/Backend/models/. $DEPLOYPATH/models/
+    - /bin/cp -R dist/. $DEPLOYPATH/public/
+    - source /home/southinno/venv/ict-app/20/bin/activate && cd $DEPLOYPATH && npm install --omit=dev
+    - /bin/mkdir -p $DEPLOYPATH/tmp && /bin/touch $DEPLOYPATH/tmp/restart.txt
