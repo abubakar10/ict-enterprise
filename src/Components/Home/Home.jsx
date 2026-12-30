@@ -5,7 +5,6 @@ import HomeFeature from './HomeFeature/HomeFeature'
 import HomeSolutions from './HomeSolutions/HomeSolutions'
 // import HomeStats from './HomeStats/HomeStats'
 import HomePartners from './HomePartners/HomePartners'
-import HomeTestimonials from './HomeTestimonials/HomeTestimonials'
 
 
 const Home = () => {
@@ -17,7 +16,6 @@ const Home = () => {
       <HomeSolutions />
       {/* <HomeStats /> */}
       <HomePartners />
-      <HomeTestimonials />
     </>
   )
 }

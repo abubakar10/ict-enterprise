@@ -20,7 +20,7 @@ const ContactMap = () => {
     {
       city: "Islamabad",
       address: "Office No.1, Ground Floor, MBC Plaza, Sector I, Bahria Enclave, Islamabad, Pakistan. Postal Code: 44000",
-      phone: "+92 12345678",
+      phone: "03398428400",
       email: "info@ictsolutions.com.pk"
     }
   ];
@@ -52,7 +52,7 @@ const ContactMap = () => {
                   </p>
                   <p className="office-phone">
                     <FontAwesomeIcon icon={faPhone} className="detail-icon" />
-                    {office.phone}
+                    <a href="tel:+923398428400">{office.phone}</a>
                   </p>
                   <p className="office-email">
                     <FontAwesomeIcon icon={faEnvelope} className="detail-icon" />

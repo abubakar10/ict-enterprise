@@ -158,6 +158,11 @@
           }
 
           .office-details {
+            a {
+              color: inherit;
+              text-decoration: none;
+            }
+
             p {
               display: flex;
               align-items: flex-start;

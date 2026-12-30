@@ -64,7 +64,7 @@ const Footer = () => {
             <a href="mailto:info@ictsolutions.com.pk">info@ictsolutions.com.pk</a>
           </p>
           <p className="head-para">
-            <a href="tel:+9221111482711">Phone: 12345679</a>
+            <a href="tel:+923398428400">Phone: 03398428400</a>
           </p>
           {/* <p className="head-para">Fax: 021 4554818</p> */}
         </div>

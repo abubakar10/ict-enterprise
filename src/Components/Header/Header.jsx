@@ -152,6 +152,9 @@ const Header = () => {
       </div>
 
       <div className="auth-buttons">
+        <a className="header-phone" href="tel:+923398428400">
+          03398428400
+        </a>
         {/* <button className="btn btn-login" onClick={() => navigate('/')}>
           Login
         </button> */}

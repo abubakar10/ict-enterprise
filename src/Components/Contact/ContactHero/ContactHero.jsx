@@ -29,7 +29,9 @@ const ContactHero = () => {
             <div className="quick-icon">📞</div>
             <div className="quick-content">
               <div className="quick-label">Phone</div>
-              <div className="quick-value">+92 12345678</div>
+              <div className="quick-value">
+                <a href="tel:+923398428400">03398428400</a>
+              </div>
             </div>
           </div>
           <div className="quick-item">

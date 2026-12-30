@@ -15,8 +15,8 @@ const Csection2 = () => {
     {
       imgSrc: phoneIcon,
       title: "UAN",
-      buttonText: "Call us : 021111482711",
-      link: "tel:021111482711",
+      buttonText: "Call us : 03398428400",
+      link: "tel:+923398428400",
     },
     {
       imgSrc: mailIcon,

@@ -75,7 +75,7 @@ const ContactForm = () => {
     {
       icon: faPhone,
       title: "Call Us",
-      description: "1234567890\nMon-Fri: 9AM - 6PM"
+      description: "03398428400\nMon-Fri: 9AM - 6PM"
     }
   ];
 

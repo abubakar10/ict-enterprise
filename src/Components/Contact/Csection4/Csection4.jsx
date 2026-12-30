@@ -8,7 +8,7 @@ const Csection4 = () => {
     {
       city: "Karachi",
       address: "6/K, Block 2, P.E.C.H.S, Near Model School, Karachi, Pakistan",
-      phone: "+92 21 34188536-8",
+      phone: "03398428400",
       fax: "+92 21 34554818",
       uan: "+92 21 111-482-711",
       image: KarachiImage,
@@ -17,7 +17,7 @@ const Csection4 = () => {
       city: "Lahore",
       address:
         "Office No. 32, 1st Floor, I.T Tower 73-E/1, Hali Rd, Block A Gulberg III, Lahore, Pakistan",
-      phone: "04237874358",
+      phone: "03398428400",
       fax: "+92 21 34554818",
       uan: "+92 21 111-482-711",
       image: LahoreImage,
@@ -25,7 +25,7 @@ const Csection4 = () => {
     {
       city: "Islamabad",
       address: "Office No.1, Ground Floor, MBC Plaza, Sector I, Bahria Enclave, Islamabad, Pakistan. Postal Code: 44000",
-      phone: "+92 51 2744956",
+      phone: "03398428400",
       fax: "+92 21 34554818",
       uan: "+92 21 111-482-711",
       image: IslamabadImage,
